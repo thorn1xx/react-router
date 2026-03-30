@@ -27,7 +27,7 @@ const Todo = () => {
           {todo && todo.map((e) => (
             <div className="items" key={e.id}>
               <h2>Title: {e.title}</h2>
-              <h3>Todo: {e.completed}</h3>
+              <h3>Todo: {e.completed ? "Done" : "Not done"}</h3>
             </div>
           ))}
         </div>
